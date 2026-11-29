@@ -442,3 +442,6 @@ body:has(.player[open]){overflow:hidden}
 /* weekly reels */
 .reel-weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media (max-width:760px){.reel-weeks{grid-template-columns:1fr 1fr}}
+
+/* six logos: three per row on desktop */
+@media (min-width:981px){.brands{grid-template-columns:repeat(3,1fr)}}
