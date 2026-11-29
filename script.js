@@ -76,7 +76,8 @@ const VIDEOS = {
   'gurukul': { name: 'Vishwashanti Gurukul', files: ['gurukul1.mp4', 'gurukul2.mp4'] },
   'oats-crush': { name: 'Oats Crush', files: ['oatscrush1.mp4', 'oatscrush2.mp4'] },
   'finearkiton': { name: 'Finearkiton', files: ['finearticon1.mp4', 'finearticon2.mp4'] },
-  'kubota': { name: 'Kubota', files: ['kubota1.mp4', 'kubota2.mp4'] }
+  'kubota': { name: 'Kubota', files: ['kubota1.mp4', 'kubota2.mp4'] },
+  'dada-kunjeer': { name: 'Dada Kunjeer', files: ['kunjeer1.mp4', 'kunjeer2.mp4'] }
 };
 const player = $('.player'), list = $('.player-list'), tabs = $('.player-tabs');
 
