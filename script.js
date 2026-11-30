@@ -41,7 +41,7 @@ secs.forEach(s => spy.observe(s));
 // Reveal on scroll (staggered inside grids)
 const groups = '.bento,.crew,.gear,.brands,.trio,.steps,.hero-stats';
 $$(groups).forEach(g => [...g.children].forEach((c, i) => c.style.setProperty('--d', i * 0.08 + 's')));
-const rvTargets = $$('.sec-head,.logo-card,.prog,.count,.flow,.wk,.card,.crew-item,.gear-item,.brand-tile,.profile,.site-card,.main-cam,.steps li,.trio div,.footer .wrap > *');
+const rvTargets = $$('.sec-head,.logo-card,.prog,.count,.flow,.wk,.card,.crew-item,.gear-item,.brand-tile,.svc,.site-card,.main-cam,.steps li,.trio div,.footer .wrap > *');
 rvTargets.forEach(t => t.classList.add('rv'));
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }

@@ -445,3 +445,17 @@ body:has(.player[open]){overflow:hidden}
 
 /* six logos: three per row on desktop */
 @media (min-width:981px){.brands{grid-template-columns:repeat(3,1fr)}}
+
+/* services in the About section */
+.about-side .sec-head .sub{margin-top:18px}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;counter-reset:svc}
+.svc{padding:20px 22px;counter-increment:svc}
+.svc::after{content:counter(svc,decimal-leading-zero);display:block;order:-1;margin-bottom:10px;font-family:var(--head);font-weight:800;font-size:12px;color:#a78bfa}
+.svc{display:flex;flex-direction:column}
+.svc h3{font-size:15px;line-height:1.4;margin-bottom:6px}
+.svc p{font-size:13px;line-height:1.55;color:var(--mute)}
+.svc.hi{grid-column:1/-1;background:linear-gradient(135deg,#2e1b86,#151140);border-color:#6d52d9}
+.svc.hi p{color:#cfcbf5}
+@media (max-width:620px){.svc-grid{grid-template-columns:1fr}}
+.svc:last-child{grid-column:1/-1}
+.about-side h2 span{display:block}
